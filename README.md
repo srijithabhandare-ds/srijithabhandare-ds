@@ -16,27 +16,6 @@
 
 <br/>
 
-```text
-+==============================================+
-|                                              |
-|                 W A N T E D                  |
-|     * FOR BUILDING BEYOND THE TUTORIAL *     |
-|                                              |
-+----------------------------------------------+
-|                                              |
-|             SRIJITH A. BHANDARE              |
-|                                              |
-|                  LAST SEEN                   |
-|      Debugging Python by lantern light       |
-|                                              |
-|                KNOWN ALIASES                 |
-|    Future AI Engineer / Software Engineer    |
-|                                              |
-+----------------------------------------------+
-|                --- REWARD ---                |
-|         ONE MEANINGFUL COLLABORATION         |
-+==============================================+
-```
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
