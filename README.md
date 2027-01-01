@@ -1,6 +1,10 @@
 <!-- THE ENGINEER'S JOURNAL · EST. 2027 -->
 
 <p align="center">
+  <img src="./srijith.jpeg" width="320" alt="Srijith A. Bhandare"/>
+</p>
+
+<p align="center">
   <img src="./journal-header.svg" width="100%" alt="Field journal of Srijith A. Bhandare"/>
 </p>
 
@@ -151,6 +155,16 @@ My digital headquarters for projects, skills and achievements.
 
 <p align="center">
   <img width="75%" src="https://streak-stats.demolab.com?user=srijithabhandare-ds&hide_border=true&background=1A120D&ring=B8863B&fire=C0452C&currStreakNum=F0DFB8&sideNums=F0DFB8&currStreakLabel=C5A46D&sideLabels=C5A46D&dates=A89270" alt="GitHub streak"/>
+</p>
+
+### 🕯️ Fresh Tracks (latest commits)
+
+<!-- COMMITS:START -->
+<i>Waiting for the first run.</i>
+<!-- COMMITS:END -->
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=srijithabhandare-ds&bg_color=1A120D&color=E8D6B0&line=B8863B&point=C0452C&hide_border=true&area=true" alt="Contribution graph"/>
 </p>
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
