@@ -1,10 +1,6 @@
 <!-- THE ENGINEER'S JOURNAL · EST. 2027 -->
 
 <p align="center">
-  <img src="./srijith.jpeg" width="320" alt="Srijith A. Bhandare"/>
-</p>
-
-<p align="center">
   <img src="./journal-header.svg" width="100%" alt="Field journal of Srijith A. Bhandare"/>
 </p>
 
