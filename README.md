@@ -1,131 +1,181 @@
-<!-- ============ BANNER ============ -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Srijith%20A%20Bhandare&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20in%20the%20making&descSize=18&descAlignY=58" alt="banner"/>
-</p>
+<!-- THE ENGINEER'S JOURNAL · EST. 2027 -->
 
-<!-- ============ TYPING HEADLINE ============ -->
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D9FF&center=true&vCenter=true&width=650&lines=B.Tech+CSE+(Data+Science)+Student;Building+AI+%26+Software+Projects;Learning+DSA%2C+ML+%26+Deep+Learning;Open+to+Collaboration+%26+Hackathons" alt="typing" />
-  </a>
+  <img src="./journal-header.svg" width="100%" alt="Field journal of Srijith A. Bhandare"/>
 </p>
 
 <p align="center">
-  <a href="https://linkedin.com/in/srijith-a-bhandare-497625410"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:srijithabhandare.in@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <a href="#"><img src="https://img.shields.io/badge/Portfolio-Visit-00D9FF?style=for-the-badge&logo=googlechrome&logoColor=black"/></a>
-  <!-- TODO: replace "#" with your portfolio URL -->
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=20&pause=1500&color=C5A46D&center=true&vCenter=true&width=650&lines=An+engineer+in+the+making;Data+Science+student;Python+%E2%80%A2+Backend+%E2%80%A2+AI;Learn+deeply.+Build+deliberately." alt="Engineer in the making. Python, Backend, AI."/>
 </p>
 
----
+<p align="center">
+  <a href="https://linkedin.com/in/srijith-a-bhandare-497625410"><img src="https://img.shields.io/badge/LINKEDIN-RIDE%20WITH%20ME-B8863B?style=for-the-badge&labelColor=1A120D" alt="LinkedIn"/></a>
+  <a href="mailto:srijithabhandare.in@gmail.com"><img src="https://img.shields.io/badge/EMAIL-SEND%20A%20TELEGRAM-7A2A18?style=for-the-badge&logo=gmail&logoColor=F0DFB8&labelColor=1A120D" alt="Email"/></a>
+  <a href="https://github.com/srijithabhandare-ds"><img src="https://img.shields.io/badge/GITHUB-VISIT%20CAMP-4A3524?style=for-the-badge&logo=github&logoColor=F0DFB8&labelColor=1A120D" alt="GitHub"/></a>
+</p>
 
-## ⚡ whoami
+<br/>
+
+<div align="center">
+
+<table>
+<tr><td align="center">
+
+### ✦ W A N T E D ✦
+
+**SRIJITH A. BHANDARE**
+
+*for building beyond the tutorial*
+
+**Last seen:** debugging Python by lantern light<br/>
+**Known aliases:** Future AI Engineer · Software Engineer<br/>
+**Reward:** one meaningful collaboration
+
+</td></tr>
+</table>
+
+</div>
+
+<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
+
+## 📜 CHAPTER I · The Man Behind the Code
+
+> ✍️ *Been at the Python a while now. Knowing the syntax is one thing. Building something that lasts is another.*
+
+I'm a **B.Tech Data Science** student building toward a career as an **AI and Software Engineer**.
+
+Right now I'm strengthening my programming and software engineering foundations, and learning what it takes to run modern AI applications. I care about fundamentals, real problems and projects that hold up outside a tutorial.
 
 ```python
 class Srijith:
-    name       = "Srijith A Bhandare"
-    degree     = "B.Tech CSE (Data Science)"
-    goal       = "AI Engineer / Software Engineer"
-    languages  = ["Python", "C", "JavaScript", "Java (learning)"]
-    focus      = ["DSA", "Machine Learning", "SQL", "Open Source"]
-    mindset    = "Learn deeply. Build deliberately. Ship consistently."
+    name = "Srijith A. Bhandare"
+    education = "B.Tech, Data Science"
+    primary_language = "Python"
+    ambition = ("AI Engineer", "Software Engineer")
+    interests = (
+        "Backend Development", "Machine Learning",
+        "LLM Engineering", "Agentic AI", "Open Source",
+    )
+    creed = "Learn deeply. Build deliberately."
 
-    def current_mission(self):
-        return "Turn fundamentals into real, deployed AI projects"
-
-    def open_to(self):
-        return ["AI/ML projects", "Hackathons", "Open-source", "Collaboration"]
+    def ultimate_goal(self) -> str:
+        return "Build technology that matters"
 ```
 
----
+<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-## 🛠️ Tech Stack
+## 🧰 CHAPTER II · The Armoury
+
+> ✍️ *A tool is only as good as the hand that holds it. Still practising with a few of these.*
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,c,java,js&theme=dark" alt="Python, C, Java, JavaScript"/>
+
+**Tools of the trade**
+
+<img src="https://skillicons.dev/icons?i=git,github,linux,vscode,html,css,mysql,postgres&theme=dark" alt="Git, GitHub, Linux, VS Code, HTML, CSS, MySQL, PostgreSQL"/>
+
+**Breaking in**
+
+<img src="https://skillicons.dev/icons?i=fastapi,docker&theme=dark" alt="FastAPI, Docker"/>
+
+<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
+
+## ⚖️ The Code I Ride By
+
+| I will | I won't |
+|:---|:---|
+| Understand the code I ship | Paste what I can't explain |
+| Finish what I start | Collect half-built projects |
+| Ask when I'm stuck | Pretend I know |
+| Leave a repo better than I found it | Leave the next person guessing |
+
+<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
+
+## 🗺️ CHAPTER III · The Trail Ahead: January 2027
+
+> **Mission:** go from intermediate Python to professional software engineering practice.
+
+| Territory | Objective | Proof of work |
+|:---|:---|:---|
+| 🐍 **Python** | OOP, type hints, advanced concepts | A typed, modular package |
+| ⚡ **Async** | `asyncio`, `async` / `await` | A concurrent data fetcher |
+| 🏗️ **Backend** | FastAPI, REST APIs | A documented API |
+| 🛡️ **Validation** | Pydantic v2 | Strict request and response models |
+| 🗄️ **Database** | SQL, PostgreSQL, pgvector | A similarity search feature |
+| 🌿 **Workflow** | Git branches, pull requests | Reviewed, clean history |
+| 🐧 **Systems** | Linux, Docker | A containerised app |
+
+<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
+
+## ⚔️ CHAPTER IV · Field Records
+
+> ✍️ *Some things I built. Each one taught me what the tutorials left out.*
+
+### 🔥 Disaster Ready
+**Disaster Preparedness Simulator** · 🥈 *2nd Place, Pixel Craft*
+
+An interactive platform that helps people understand emergency scenarios and improve their readiness.
+
+`Frontend` `Interactive Experience` `Preparedness`
+
+**[Repository →](https://github.com/srijithabhandare-ds/disaster-ready)** &nbsp;·&nbsp; **[Live Demo →](https://disaster-ready-wine.vercel.app/)**
+
+### 📚 READORA
+**Smart University Library System**
+
+A library management platform with workflows for students, faculty and administrators.
+
+`Application Development` `Role-Based Workflows` `Library Management`
+
+**[Repository →](https://github.com/srijithabhandare-ds/readora-smart-library)**
+
+### 🌐 The Homestead
+**Personal Developer Portfolio** · 🚧 *Under construction*
+
+My digital headquarters for projects, skills and achievements.
+
+`React` `Animation` `Interactive Design`
+
+<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
+
+## 📊 CHAPTER V · The Ledger
+
+> ✍️ *Tally of the days worked. Honest numbers, good or bad.*
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,java,js,html,css,git,github,linux,mysql,pandas&theme=dark" alt="skills"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=srijithabhandare-ds&show_icons=true&hide_border=true&bg_color=1A120D&title_color=C5A46D&icon_color=B8863B&text_color=E8D6B0" alt="GitHub statistics"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srijithabhandare-ds&layout=compact&hide_border=true&bg_color=1A120D&title_color=C5A46D&text_color=E8D6B0" alt="Most used languages"/>
 </p>
-<!-- TODO: add numpy, sklearn, tensorflow, pytorch, vscode once you've actually used them -->
-
----
-
-## 🔥 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ AI Identity Threat Detection</h3>
-      <p>Detects identity-related threats, suspicious behaviour, and potential fraud using AI techniques.</p>
-      <p><b>Stack:</b> Python · ML</p>
-      <!-- TODO: add result, e.g. "Achieved XX% accuracy" -->
-      <a href="https://github.com/srijithabhandare-ds/REPO-NAME">View Code →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌿 Dosha Profiling & Health Recommender</h3>
-      <p>Profiles users from their inputs and generates personalized holistic health recommendations.</p>
-      <p><b>Stack:</b> Python · ML · Recommender Systems</p>
-      <a href="https://github.com/srijithabhandare-ds/REPO-NAME">View Code →</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>📊 Student Performance Analysis</h3>
-      <p>Explores educational data to uncover patterns affecting student performance.</p>
-      <p><b>Stack:</b> Python · Pandas · Matplotlib</p>
-      <a href="https://github.com/srijithabhandare-ds/REPO-NAME">View Code →</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌐 Personal Portfolio</h3>
-      <p>Responsive portfolio website showcasing my projects, skills, and journey.</p>
-      <p><b>Stack:</b> HTML · CSS · JavaScript</p>
-      <a href="https://github.com/srijithabhandare-ds/REPO-NAME">Code →</a> · <a href="#">Live →</a>
-    </td>
-  </tr>
-</table>
-
----
-
-## 🗺️ 2026–2027 Roadmap
-
-```text
-Programming Foundations   [██████████░░]  in progress
-Data Structures & Algos   [██████░░░░░░]  in progress
-SQL & Databases           [███░░░░░░░░░]  next
-Machine Learning          [██░░░░░░░░░░]  next
-Deep Learning             [█░░░░░░░░░░░]  planned
-NLP & Transformers        [░░░░░░░░░░░░]  planned
-Generative AI / LLMs      [░░░░░░░░░░░░]  planned
-AI Engineering            [░░░░░░░░░░░░]  target 🎯
-```
-<!-- TODO: adjust the bars honestly as you progress and update monthly -->
-
----
-
-## 📈 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=srijithabhandare-ds&show_icons=true&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=srijithabhandare-ds&layout=compact&hide_border=true&theme=tokyonight&bg_color=0d1117" alt="langs"/>
+  <img width="75%" src="https://streak-stats.demolab.com?user=srijithabhandare-ds&hide_border=true&background=1A120D&ring=B8863B&fire=C0452C&currStreakNum=F0DFB8&sideNums=F0DFB8&currStreakLabel=C5A46D&sideLabels=C5A46D&dates=A89270" alt="GitHub streak"/>
+</p>
+
+<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
+
+## 🔥 CHAPTER VI · The Campfire
+
+> ✍️ *Fire is warm and there is room. Bring an idea.*
+
+Pull up a seat. I'm open to:
+
+- 🤝 AI and software engineering collaborations
+- 🌱 Open-source contributions
+- 🏆 Hackathons and technical competitions
+- 📖 Learning and building with ambitious developers
+
+<p align="center">
+  <i>"Rough road behind, open country ahead. Keep riding."
+  <br/><br/>
+  — S.A.B.</i>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=srijithabhandare-ds&theme=tokyonight&hide_border=true&background=0d1117" alt="streak"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0807,40:3A1410,75:7A2A18,100:B8863B&height=140&section=footer" width="100%" alt=""/>
 </p>
 
----
-
-## 🐍 Contribution Snake
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/srijithabhandare-ds/srijithabhandare-ds/output/github-contribution-grid-snake-dark.svg" alt="snake"/>
-</p>
-
----
-
-## 🤝 Let's Build Something
-
-Looking for teammates and mentors in **AI/ML, open source, and hackathons**.
-If you're building something interesting, [reach out](mailto:srijithabhandare.in@gmail.com).
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" alt="footer"/>
+  <sub>THE ENGINEER'S JOURNAL · SRIJITH A. BHANDARE · 2027</sub>
 </p>
