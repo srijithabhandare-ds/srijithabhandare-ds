@@ -176,7 +176,7 @@ Pull up a seat. I'm open to:
 - ✦ Learning and building with ambitious developers
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=22&duration=900&pause=200&repeat=false&color=C5A46D&center=true&vCenter=true&width=700&height=120&multiline=true&lines=Rough%20road%20behind%2C;open%20country%20ahead.;-%20S.A.B." alt="Rough road behind, open country ahead. Srijith "/>
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=22&duration=900&pause=200&repeat=false&color=C5A46D&center=true&vCenter=true&width=700&height=120&multiline=true&lines=Rough%20road%20behind%2C;open%20country%20ahead.;-%20Srijith" alt="Rough road behind, open country ahead. Srijith "/>
 </p>
 
 
