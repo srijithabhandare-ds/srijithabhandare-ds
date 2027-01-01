@@ -23,7 +23,7 @@
 
 ### ✦ W A N T E D ✦
 
-**SRIJITH A. BHANDARE**
+**SRIJITH A BHANDARE**
 
 *for building beyond the tutorial*
 
@@ -169,7 +169,7 @@ Pull up a seat. I'm open to:
 <p align="center">
   <i>"Rough road behind, open country ahead. Keep riding."
   <br/><br/>
-  — S.A.B.</i>
+  — Srijith</i>
 </p>
 
 <p align="center">
@@ -177,5 +177,5 @@ Pull up a seat. I'm open to:
 </p>
 
 <p align="center">
-  <sub>THE ENGINEER'S JOURNAL · SRIJITH A. BHANDARE · 2027</sub>
+  <sub>THE ENGINEER'S JOURNAL · SRIJITH A BHANDARE · 2027</sub>
 </p>
