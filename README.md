@@ -23,7 +23,7 @@
 
 ### ✦ W A N T E D ✦
 
-**SRIJITH A BHANDARE**
+**SRIJITH A. BHANDARE**
 
 *for building beyond the tutorial*
 
@@ -169,13 +169,19 @@ Pull up a seat. I'm open to:
 <p align="center">
   <i>"Rough road behind, open country ahead. Keep riding."
   <br/><br/>
-  — Srijith</i>
+  — S.A.B.</i>
+</p>
+
+
+
+<p align="center">
+  <sub>THE ENGINEER'S JOURNAL · SRIJITH A. BHANDARE · 2027</sub>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0807,40:3A1410,75:7A2A18,100:B8863B&height=140&section=footer" width="100%" alt=""/>
+  <img src="./red-dead-redemption-3840x2160-10624.png" width="100%" alt="Seven silhouetted riders walking against a red sunset"/>
 </p>
 
 <p align="center">
-  <sub>THE ENGINEER'S JOURNAL · SRIJITH A BHANDARE · 2027</sub>
+  <sub>Artwork: Red Dead Redemption 2 © Rockstar Games</sub>
 </p>
