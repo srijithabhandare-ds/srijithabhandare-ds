@@ -16,53 +16,90 @@
 
 <br/>
 
-<div align="center">
-
-<table>
-<tr><td align="center">
-
-### ✦ W A N T E D ✦
-
-**SRIJITH A. BHANDARE**
-
-*for building beyond the tutorial*
-
-**Last seen:** debugging Python by lantern light<br/>
-**Known aliases:** Future AI Engineer · Software Engineer<br/>
-**Reward:** one meaningful collaboration
-
-</td></tr>
-</table>
-
-</div>
-
-<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
-
-<p align="center">
-  <img src="./chapter-1.svg" width="100%" alt="Chapter I. I'm a B.Tech Data Science student building toward a career as an AI and Software Engineer, with Python as my main language. Interests: backend development, machine learning, LLM engineering, agentic AI and open source."/>
-</p>
+```text
++==============================================+
+|                                              |
+|                 W A N T E D                  |
+|     * FOR BUILDING BEYOND THE TUTORIAL *     |
+|                                              |
++----------------------------------------------+
+|                                              |
+|             SRIJITH A. BHANDARE              |
+|                                              |
+|                  LAST SEEN                   |
+|      Debugging Python by lantern light       |
+|                                              |
+|                KNOWN ALIASES                 |
+|    Future AI Engineer / Software Engineer    |
+|                                              |
++----------------------------------------------+
+|                --- REWARD ---                |
+|         ONE MEANINGFUL COLLABORATION         |
++==============================================+
+```
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-## 🧰 CHAPTER II · The Armoury
+```text
++======================================================+
+|                  C H A P T E R   I                   |
+|               THE MAN BEHIND THE CODE                |
++======================================================+
+```
+
+> ✍️ *Been at the Python a while now. Knowing the syntax is one thing. Building something that lasts is another.*
+
+I'm a **B.Tech Data Science** student building toward a career as an **AI and Software Engineer**.
+
+Right now I'm strengthening my programming and software engineering foundations, and learning what it takes to run modern AI applications. I care about fundamentals, real problems and projects that hold up outside a tutorial.
+
+```python
+class Srijith:
+    name = "Srijith A. Bhandare"
+    education = "B.Tech, Data Science"
+    primary_language = "Python"
+    ambition = ("AI Engineer", "Software Engineer")
+    interests = (
+        "Backend Development", "Machine Learning",
+        "LLM Engineering", "Agentic AI", "Open Source",
+    )
+    creed = "Learn deeply. Build deliberately."
+
+    def ultimate_goal(self) -> str:
+        return "Build technology that matters"
+```
+
+<p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
+
+```text
++======================================================+
+|                 C H A P T E R   I I                  |
+|                     THE ARMOURY                      |
++======================================================+
+```
 
 > ✍️ *A tool is only as good as the hand that holds it. Still practising with a few of these.*
 
-**Languages**
+**✦ Sidearms (Languages)**
 
 <img src="https://skillicons.dev/icons?i=python,c,java,js&theme=dark" alt="Python, C, Java, JavaScript"/>
 
-**Tools of the trade**
+**✦ Saddlebag (Tools)**
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,html,css,mysql,postgres&theme=dark" alt="Git, GitHub, Linux, VS Code, HTML, CSS, MySQL, PostgreSQL"/>
 
-**Breaking in**
+**✦ Breaking In (Learning)**
 
 <img src="https://skillicons.dev/icons?i=fastapi,docker&theme=dark" alt="FastAPI, Docker"/>
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-## ⚖️ The Code I Ride By
+```text
++======================================================+
+|                  ~ THE CAMP RULES ~                  |
+|                  THE CODE I RIDE BY                  |
++======================================================+
+```
 
 | I will | I won't |
 |:---|:---|
@@ -73,27 +110,37 @@
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-## 🗺️ CHAPTER III · The Trail Ahead: January 2027
+```text
++======================================================+
+|                C H A P T E R   I I I                 |
+|            THE TRAIL AHEAD: JANUARY 2027             |
++======================================================+
+```
 
 > **Mission:** go from intermediate Python to professional software engineering practice.
 
 | Territory | Objective | Proof of work |
 |:---|:---|:---|
-| 🐍 **Python** | OOP, type hints, advanced concepts | A typed, modular package |
-| ⚡ **Async** | `asyncio`, `async` / `await` | A concurrent data fetcher |
-| 🏗️ **Backend** | FastAPI, REST APIs | A documented API |
-| 🛡️ **Validation** | Pydantic v2 | Strict request and response models |
-| 🗄️ **Database** | SQL, PostgreSQL, pgvector | A similarity search feature |
-| 🌿 **Workflow** | Git branches, pull requests | Reviewed, clean history |
-| 🐧 **Systems** | Linux, Docker | A containerised app |
+| **Python** | OOP, type hints, advanced concepts | A typed, modular package |
+| **Async** | `asyncio`, `async` / `await` | A concurrent data fetcher |
+| **Backend** | FastAPI, REST APIs | A documented API |
+| **Validation** | Pydantic v2 | Strict request and response models |
+| **Database** | SQL, PostgreSQL, pgvector | A similarity search feature |
+| **Workflow** | Git branches, pull requests | Reviewed, clean history |
+| **Systems** | Linux, Docker | A containerised app |
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-## ⚔️ CHAPTER IV · Field Records
+```text
++======================================================+
+|                 C H A P T E R   I V                  |
+|                    FIELD RECORDS                     |
++======================================================+
+```
 
 > ✍️ *Some things I built. Each one taught me what the tutorials left out.*
 
-### 🔥 Disaster Ready
+### ✦ Record No. 1 · Disaster Ready
 **Disaster Preparedness Simulator** · 🥈 *2nd Place, Pixel Craft*
 
 An interactive platform that helps people understand emergency scenarios and improve their readiness.
@@ -102,7 +149,7 @@ An interactive platform that helps people understand emergency scenarios and imp
 
 **[Repository →](https://github.com/srijithabhandare-ds/disaster-ready)** &nbsp;·&nbsp; **[Live Demo →](https://disaster-ready-wine.vercel.app/)**
 
-### 📚 READORA
+### ✦ Record No. 2 · READORA
 **Smart University Library System**
 
 A library management platform with workflows for students, faculty and administrators.
@@ -111,7 +158,7 @@ A library management platform with workflows for students, faculty and administr
 
 **[Repository →](https://github.com/srijithabhandare-ds/readora-smart-library)**
 
-### 🌐 The Homestead
+### ✦ Record No. 3 · The Homestead
 **Personal Developer Portfolio** · 🚧 *Under construction*
 
 My digital headquarters for projects, skills and achievements.
@@ -120,7 +167,12 @@ My digital headquarters for projects, skills and achievements.
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-## 📊 CHAPTER V · The Ledger
+```text
++======================================================+
+|                  C H A P T E R   V                   |
+|                      THE LEDGER                      |
++======================================================+
+```
 
 > ✍️ *Tally of the days worked. Honest numbers, good or bad.*
 
@@ -133,7 +185,12 @@ My digital headquarters for projects, skills and achievements.
   <img width="75%" src="https://streak-stats.demolab.com?user=srijithabhandare-ds&hide_border=true&background=1A120D&ring=B8863B&fire=C0452C&currStreakNum=F0DFB8&sideNums=F0DFB8&currStreakLabel=C5A46D&sideLabels=C5A46D&dates=A89270" alt="GitHub streak"/>
 </p>
 
-### 🕯️ Fresh Tracks (latest commits)
+```text
++======================================================+
+|                ~ HOT OFF THE TRAIL ~                 |
+|                     FRESH TRACKS                     |
++======================================================+
+```
 
 <!-- COMMITS:START -->
 <i>Waiting for the first run.</i>
@@ -145,16 +202,21 @@ My digital headquarters for projects, skills and achievements.
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-## 🔥 CHAPTER VI · The Campfire
+```text
++======================================================+
+|                 C H A P T E R   V I                  |
+|                     THE CAMPFIRE                     |
++======================================================+
+```
 
 > ✍️ *Fire is warm and there is room. Bring an idea.*
 
 Pull up a seat. I'm open to:
 
-- 🤝 AI and software engineering collaborations
-- 🌱 Open-source contributions
-- 🏆 Hackathons and technical competitions
-- 📖 Learning and building with ambitious developers
+- ✦ AI and software engineering collaborations
+- ✦ Open-source contributions
+- ✦ Hackathons and technical competitions
+- ✦ Learning and building with ambitious developers
 
 <p align="center">
   <i>"Rough road behind, open country ahead. Keep riding."
