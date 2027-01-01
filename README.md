@@ -38,29 +38,9 @@
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-## 📜 CHAPTER I · The Man Behind the Code
-
-> ✍️ *Been at the Python a while now. Knowing the syntax is one thing. Building something that lasts is another.*
-
-I'm a **B.Tech Data Science** student building toward a career as an **AI and Software Engineer**.
-
-Right now I'm strengthening my programming and software engineering foundations, and learning what it takes to run modern AI applications. I care about fundamentals, real problems and projects that hold up outside a tutorial.
-
-```python
-class Srijith:
-    name = "Srijith A. Bhandare"
-    education = "B.Tech, Data Science"
-    primary_language = "Python"
-    ambition = ("AI Engineer", "Software Engineer")
-    interests = (
-        "Backend Development", "Machine Learning",
-        "LLM Engineering", "Agentic AI", "Open Source",
-    )
-    creed = "Learn deeply. Build deliberately."
-
-    def ultimate_goal(self) -> str:
-        return "Build technology that matters"
-```
+<p align="center">
+  <img src="./chapter-1.svg" width="100%" alt="Chapter I. I'm a B.Tech Data Science student building toward a career as an AI and Software Engineer, with Python as my main language. Interests: backend development, machine learning, LLM engineering, agentic AI and open source."/>
+</p>
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
