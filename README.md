@@ -16,15 +16,11 @@
 
 <br/>
 
-
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-```text
-+======================================================+
-|                  C H A P T E R   I                   |
-|               THE MAN BEHIND THE CODE                |
-+======================================================+
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=26&duration=900&pause=200&repeat=false&color=B8863B&center=true&vCenter=true&width=700&height=100&multiline=true&lines=CHAPTER%20I;The%20Man%20Behind%20The%20Code" alt="Chapter I: The Man Behind The Code"/>
+</p>
 
 > ✍️ *Been at the Python a while now. Knowing the syntax is one thing. Building something that lasts is another.*
 
@@ -50,35 +46,29 @@ class Srijith:
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-```text
-+======================================================+
-|                 C H A P T E R   I I                  |
-|                     THE ARMOURY                      |
-+======================================================+
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=26&duration=900&pause=200&repeat=false&color=B8863B&center=true&vCenter=true&width=700&height=100&multiline=true&lines=CHAPTER%20II;The%20Armoury" alt="Chapter II: The Armoury"/>
+</p>
 
 > ✍️ *A tool is only as good as the hand that holds it. Still practising with a few of these.*
 
-**✦ Sidearms (Languages)**
+#### ✦ Sidearms (Languages)
 
 <img src="https://skillicons.dev/icons?i=python,c,java,js&theme=dark" alt="Python, C, Java, JavaScript"/>
 
-**✦ Saddlebag (Tools)**
+#### ✦ Saddlebag (Tools)
 
 <img src="https://skillicons.dev/icons?i=git,github,linux,vscode,html,css,mysql,postgres&theme=dark" alt="Git, GitHub, Linux, VS Code, HTML, CSS, MySQL, PostgreSQL"/>
 
-**✦ Breaking In (Learning)**
+#### ✦ Breaking In (Learning)
 
 <img src="https://skillicons.dev/icons?i=fastapi,docker&theme=dark" alt="FastAPI, Docker"/>
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-```text
-+======================================================+
-|                  ~ THE CAMP RULES ~                  |
-|                  THE CODE I RIDE BY                  |
-+======================================================+
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=26&duration=900&pause=200&repeat=false&color=B8863B&center=true&vCenter=true&width=700&height=100&multiline=true&lines=THE%20CAMP%20RULES;The%20Code%20I%20Ride%20By" alt="The Camp Rules: The Code I Ride By"/>
+</p>
 
 | I will | I won't |
 |:---|:---|
@@ -89,12 +79,9 @@ class Srijith:
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-```text
-+======================================================+
-|                C H A P T E R   I I I                 |
-|            THE TRAIL AHEAD: JANUARY 2027             |
-+======================================================+
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=26&duration=900&pause=200&repeat=false&color=B8863B&center=true&vCenter=true&width=700&height=100&multiline=true&lines=CHAPTER%20III;The%20Trail%20Ahead%3A%20January%202027" alt="Chapter III: The Trail Ahead: January 2027"/>
+</p>
 
 > **Mission:** go from intermediate Python to professional software engineering practice.
 
@@ -110,16 +97,14 @@ class Srijith:
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-```text
-+======================================================+
-|                 C H A P T E R   I V                  |
-|                    FIELD RECORDS                     |
-+======================================================+
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=26&duration=900&pause=200&repeat=false&color=B8863B&center=true&vCenter=true&width=700&height=100&multiline=true&lines=CHAPTER%20IV;Field%20Records" alt="Chapter IV: Field Records"/>
+</p>
 
 > ✍️ *Some things I built. Each one taught me what the tutorials left out.*
 
-### ✦ Record No. 1 · Disaster Ready
+<h3 align="left"><img src="https://readme-typing-svg.demolab.com?font=Rye&size=24&duration=900&pause=200&repeat=false&color=C0652C&center=false&vCenter=true&width=420&height=40&lines=Disaster%20Ready" alt="Disaster Ready"/></h3>
+
 **Disaster Preparedness Simulator** · 🥈 *2nd Place, Pixel Craft*
 
 An interactive platform that helps people understand emergency scenarios and improve their readiness.
@@ -128,7 +113,8 @@ An interactive platform that helps people understand emergency scenarios and imp
 
 **[Repository →](https://github.com/srijithabhandare-ds/disaster-ready)** &nbsp;·&nbsp; **[Live Demo →](https://disaster-ready-wine.vercel.app/)**
 
-### ✦ Record No. 2 · READORA
+<h3 align="left"><img src="https://readme-typing-svg.demolab.com?font=Rye&size=24&duration=900&pause=200&repeat=false&color=C0652C&center=false&vCenter=true&width=420&height=40&lines=Readora" alt="Readora"/></h3>
+
 **Smart University Library System**
 
 A library management platform with workflows for students, faculty and administrators.
@@ -137,7 +123,8 @@ A library management platform with workflows for students, faculty and administr
 
 **[Repository →](https://github.com/srijithabhandare-ds/readora-smart-library)**
 
-### ✦ Record No. 3 · The Homestead
+<h3 align="left"><img src="https://readme-typing-svg.demolab.com?font=Rye&size=24&duration=900&pause=200&repeat=false&color=C0652C&center=false&vCenter=true&width=420&height=40&lines=The%20Homestead" alt="The Homestead"/></h3>
+
 **Personal Developer Portfolio** · 🚧 *Under construction*
 
 My digital headquarters for projects, skills and achievements.
@@ -146,12 +133,9 @@ My digital headquarters for projects, skills and achievements.
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-```text
-+======================================================+
-|                  C H A P T E R   V                   |
-|                      THE LEDGER                      |
-+======================================================+
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=26&duration=900&pause=200&repeat=false&color=B8863B&center=true&vCenter=true&width=700&height=100&multiline=true&lines=CHAPTER%20V;The%20Ledger" alt="Chapter V: The Ledger"/>
+</p>
 
 > ✍️ *Tally of the days worked. Honest numbers, good or bad.*
 
@@ -164,12 +148,9 @@ My digital headquarters for projects, skills and achievements.
   <img width="75%" src="https://streak-stats.demolab.com?user=srijithabhandare-ds&hide_border=true&background=1A120D&ring=B8863B&fire=C0452C&currStreakNum=F0DFB8&sideNums=F0DFB8&currStreakLabel=C5A46D&sideLabels=C5A46D&dates=A89270" alt="GitHub streak"/>
 </p>
 
-```text
-+======================================================+
-|                ~ HOT OFF THE TRAIL ~                 |
-|                     FRESH TRACKS                     |
-+======================================================+
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=26&duration=900&pause=200&repeat=false&color=B8863B&center=true&vCenter=true&width=700&height=100&multiline=true&lines=HOT%20OFF%20THE%20TRAIL;Fresh%20Tracks" alt="Hot Off The Trail: Fresh Tracks"/>
+</p>
 
 <!-- COMMITS:START -->
 <i>Waiting for the first run.</i>
@@ -181,12 +162,9 @@ My digital headquarters for projects, skills and achievements.
 
 <p align="center"><img src="./divider.svg" width="70%" alt=""/></p>
 
-```text
-+======================================================+
-|                 C H A P T E R   V I                  |
-|                     THE CAMPFIRE                     |
-+======================================================+
-```
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=26&duration=900&pause=200&repeat=false&color=B8863B&center=true&vCenter=true&width=700&height=100&multiline=true&lines=CHAPTER%20VI;The%20Campfire" alt="Chapter VI: The Campfire"/>
+</p>
 
 > ✍️ *Fire is warm and there is room. Bring an idea.*
 
@@ -198,15 +176,13 @@ Pull up a seat. I'm open to:
 - ✦ Learning and building with ambitious developers
 
 <p align="center">
-  <i>"Rough road behind, open country ahead. Keep riding."
-  <br/><br/>
-  — S.A.B.</i>
+  <img src="https://readme-typing-svg.demolab.com?font=Rye&size=22&duration=900&pause=200&repeat=false&color=C5A46D&center=true&vCenter=true&width=700&height=120&multiline=true&lines=Rough%20road%20behind%2C;open%20country%20ahead.;-%20S.A.B." alt="Rough road behind, open country ahead. Srijith "/>
 </p>
 
 
 
 <p align="center">
-  <sub>THE ENGINEER'S JOURNAL · SRIJITH A. BHANDARE · 2027</sub>
+  <sub>THE ENGINEER'S JOURNAL · SRIJITH A BHANDARE · 2027</sub>
 </p>
 
 <p align="center">
